@@ -1,0 +1,60 @@
+# 이슈나 PR 댓글에 "@gemini"라고 쓰면 Gemini가 읽고 댓글로 답합니다.
+# 코드는 읽기만 하고 고치지 않습니다. PR에서 부르면 그 PR 코드를 기준으로 봅니다.
+# 필요한 Secret: GEMINI_API_KEY (Google AI Studio에서 무료로 발급)
+name: Gemini
+
+on:
+  issue_comment:
+    types: [created]
+
+jobs:
+  gemini:
+    if: |
+      contains(github.event.comment.body, '@gemini') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.issue.pull_request && format('refs/pull/{0}/head', github.event.issue.number) || '' }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Run Gemini
+        id: gemini
+        uses: google-github-actions/run-gemini-cli@v0
+        env:
+          GEMINI_CLI_TRUST_WORKSPACE: 'true'
+        with:
+          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
+          prompt: |
+            You are helping on the GitHub repository ${{ github.repository }}.
+            This request comes from ${{ github.event.issue.pull_request && 'pull request' || 'issue' }} #${{ github.event.issue.number }}.
+            ${{ github.event.issue.pull_request && 'The current checkout is the head of that pull request. Compare it with the default branch using git to see the changes.' || '' }}
+            Title: ${{ github.event.issue.title }}
+
+            The user's comment:
+            ${{ github.event.comment.body }}
+
+            Read the files you need, but do not modify any file.
+            Answer in the same language as the user's comment. Keep it concise and practical.
+
+      - name: Post reply
+        if: steps.gemini.outputs.summary != ''
+        uses: actions/github-script@v7
+        env:
+          REPLY: ${{ steps.gemini.outputs.summary }}
+        with:
+          github-token: ${{ github.token }}
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `**Gemini**\n\n${process.env.REPLY}`,
+            });

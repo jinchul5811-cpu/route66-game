@@ -1,0 +1,64 @@
+# 이슈나 PR 댓글에 "@gpt"라고 쓰면 OpenAI Codex(ChatGPT)가 읽고 댓글로 답합니다.
+# 코드는 읽기만 하고 고치지 않습니다. PR에서 부르면 그 PR 코드를 기준으로 봅니다.
+# 필요한 Secret: OPENAI_API_KEY
+# ("@codex"는 ChatGPT의 Codex GitHub 앱이 쓰는 이름이라 겹치지 않게 "@gpt"를 씁니다.)
+name: ChatGPT (Codex)
+
+on:
+  issue_comment:
+    types: [created]
+
+jobs:
+  codex:
+    if: |
+      contains(github.event.comment.body, '@gpt') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      final_message: ${{ steps.run_codex.outputs.final-message }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.issue.pull_request && format('refs/pull/{0}/head', github.event.issue.number) || '' }}
+          fetch-depth: 0
+
+      - name: Run Codex
+        id: run_codex
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          permission-profile: ":read-only"
+          prompt: |
+            You are helping on the GitHub repository ${{ github.repository }}.
+            This request comes from ${{ github.event.issue.pull_request && 'pull request' || 'issue' }} #${{ github.event.issue.number }}.
+            ${{ github.event.issue.pull_request && 'The current checkout is the head of that pull request. Compare it with the default branch using git to see the changes.' || '' }}
+            Title: ${{ github.event.issue.title }}
+
+            The user's comment:
+            ${{ github.event.comment.body }}
+
+            Answer in the same language as the user's comment. Keep it concise and practical.
+
+  post_reply:
+    needs: codex
+    if: needs.codex.outputs.final_message != ''
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/github-script@v7
+        env:
+          REPLY: ${{ needs.codex.outputs.final_message }}
+        with:
+          github-token: ${{ github.token }}
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `**ChatGPT (Codex)**\n\n${process.env.REPLY}`,
+            });
