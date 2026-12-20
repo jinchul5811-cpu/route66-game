@@ -1,0 +1,15339 @@
+{
+"atlas": [
+512,
+256
+],
+"source": "PixelLab",
+"sprites": {
+"Props/Rock0": {
+"rect": [
+117,
+0,
+116,
+107
+],
+"ground": 105.5,
+"off": [
+0.0841,
+1.4143
+],
+"flip": 1,
+"tint": [
+0.99,
+1.021,
+1.045
+],
+"kind": "crag",
+"art": "crag_3"
+},
+"Props/Rock1": {
+"rect": [
+0,
+0,
+116,
+108
+],
+"ground": 106.5,
+"off": [
+0.0,
+0.8839
+],
+"flip": 1,
+"tint": [
+1.005,
+1.014,
+1.018
+],
+"kind": "crag",
+"art": "crag_0"
+},
+"Props/Rock2": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0196,
+1.0009
+],
+"flip": 0,
+"tint": [
+1.02,
+1.007,
+0.991
+],
+"kind": "crag",
+"art": "boulder_2"
+},
+"Props/Rock3": {
+"rect": [
+234,
+0,
+116,
+102
+],
+"ground": 100.5,
+"off": [
+0.0245,
+1.0009
+],
+"flip": 0,
+"tint": [
+0.999,
+1.017,
+1.029
+],
+"kind": "crag",
+"art": "crag_2"
+},
+"Props/Rock4": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0421,
+0.7071
+],
+"flip": 1,
+"tint": [
+1.02,
+1.006,
+0.99
+],
+"kind": "crag",
+"art": "boulder_2"
+},
+"Props/Stones/Pebble0": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1381
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble1": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1009
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble2": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1715
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble3": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1082
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble4": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1173
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble5": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1169
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble6": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1889
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble7": {
+"rect": [
+157,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2312
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_6"
+},
+"Props/Stones/Pebble8": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1134
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble9": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0751
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble10": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1371
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble11": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1116
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble12": {
+"rect": [
+393,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1612
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_6@h"
+},
+"Props/Stones/Pebble13": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1347
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble14": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0726
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble15": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0801
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble16": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.103
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble17": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1446
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble18": {
+"rect": [
+393,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1422
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_6@h"
+},
+"Props/Stones/Pebble19": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0874
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble20": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1424
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble21": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0776
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble22": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1953
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Pebble23": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1652
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble24": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1829
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble25": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1946
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble26": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0936
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble27": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1063
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble28": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1309
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble29": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1459
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble30": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0843
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble31": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1213
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble32": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0868
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble33": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.145
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble34": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.14
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble35": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1601
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble36": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.103
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble37": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1227
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble38": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0893
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble39": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1294
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble40": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1388
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble41": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0973
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble42": {
+"rect": [
+200,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.208
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_2"
+},
+"Props/Stones/Pebble43": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2032
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble44": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1246
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble45": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1326
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble46": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1898
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble47": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1916
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble48": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1461
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble49": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1966
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble50": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.2029
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble51": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0982
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble52": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.121
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble53": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1259
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble54": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1598
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble55": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1374
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble56": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0931
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble57": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1112
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble58": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1631
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble59": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1274
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble60": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1525
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble61": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.079
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble62": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1356
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble63": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1091
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble64": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2037
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble65": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2278
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble66": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0816
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble67": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1482
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble68": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.08
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble69": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0772
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble70": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0956
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble71": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0671
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble72": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.109
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble73": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1026
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Pebble74": {
+"rect": [
+260,
+199,
+14,
+12
+],
+"ground": 10.5,
+"off": [
+0.0,
+0.1342
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_7"
+},
+"Props/Stones/Pebble75": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0882
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble76": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1496
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble77": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1487
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble78": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1121
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble79": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1308
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble80": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0845
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble81": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1432
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble82": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1666
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Pebble83": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0954
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble84": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1351
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble85": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1082
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble86": {
+"rect": [
+215,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1633
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_0"
+},
+"Props/Stones/Pebble87": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1029
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble88": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1593
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble89": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0908
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble90": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0791
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble91": {
+"rect": [
+127,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.2001
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_1"
+},
+"Props/Stones/Pebble92": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1333
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble93": {
+"rect": [
+127,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.2082
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_1"
+},
+"Props/Stones/Pebble94": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1044
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble95": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0975
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble96": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1139
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble97": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1888
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble98": {
+"rect": [
+142,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1428
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_5"
+},
+"Props/Stones/Pebble99": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0832
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble100": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1001
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble101": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1835
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble102": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0908
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble103": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1663
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble104": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1097
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble105": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1251
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble106": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1246
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble107": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0968
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble108": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0928
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble109": {
+"rect": [
+275,
+199,
+14,
+12
+],
+"ground": 10.5,
+"off": [
+0.0,
+0.208
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_9"
+},
+"Props/Stones/Pebble110": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1461
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble111": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.121
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble112": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1737
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble113": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0709
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble114": {
+"rect": [
+215,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1699
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_0"
+},
+"Props/Stones/Pebble115": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1207
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble116": {
+"rect": [
+275,
+199,
+14,
+12
+],
+"ground": 10.5,
+"off": [
+0.0,
+0.2294
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_9"
+},
+"Props/Stones/Pebble117": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1687
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble118": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.2139
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Pebble119": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1176
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble120": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1121
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble121": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2174
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble122": {
+"rect": [
+127,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1858
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_1"
+},
+"Props/Stones/Pebble123": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1399
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble124": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1302
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble125": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.082
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble126": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1064
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Pebble127": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0821
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble128": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1139
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble129": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.19
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble130": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0854
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble131": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1778
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Pebble132": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1102
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble133": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1634
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble134": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.129
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble135": {
+"rect": [
+230,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2129
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_8"
+},
+"Props/Stones/Pebble136": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1304
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble137": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0701
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble138": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1843
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble139": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.107
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble140": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0923
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble141": {
+"rect": [
+230,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1914
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_8"
+},
+"Props/Stones/Pebble142": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1498
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble143": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0873
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble144": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1057
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble145": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1605
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble146": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1099
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble147": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0881
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble148": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.165
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble149": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0921
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble150": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1392
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble151": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.2027
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble152": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1192
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble153": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.2284
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Pebble154": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1077
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble155": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.12
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble156": {
+"rect": [
+215,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1684
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_0"
+},
+"Props/Stones/Pebble157": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1036
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble158": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1068
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble159": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.075
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble160": {
+"rect": [
+245,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1932
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_10@h"
+},
+"Props/Stones/Pebble161": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1334
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble162": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1679
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Pebble163": {
+"rect": [
+215,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1796
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_0"
+},
+"Props/Stones/Pebble164": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2175
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble165": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1488
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble166": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1156
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble167": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1636
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble168": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0832
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble169": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1599
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble170": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1674
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble171": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0919
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble172": {
+"rect": [
+200,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1749
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_2"
+},
+"Props/Stones/Pebble173": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0913
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble174": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0757
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble175": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1148
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble176": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0994
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble177": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.2024
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble178": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.143
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble179": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1618
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble180": {
+"rect": [
+142,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1506
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_5"
+},
+"Props/Stones/Pebble181": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0898
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble182": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1752
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble183": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1592
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble184": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1726
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Pebble185": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2042
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble186": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1506
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble187": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.09
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble188": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1002
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble189": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1339
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble190": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.111
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble191": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1468
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble192": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.114
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble193": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1287
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble194": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1006
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble195": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1476
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble196": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0846
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble197": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0803
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble198": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1545
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble199": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1867
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble200": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0895
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble201": {
+"rect": [
+200,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.182
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_2"
+},
+"Props/Stones/Pebble202": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1459
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble203": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1504
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble204": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1728
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble205": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2352
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble206": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1495
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble207": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0797
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble208": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0856
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble209": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0913
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble210": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1412
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble211": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1125
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble212": {
+"rect": [
+200,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1454
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_2"
+},
+"Props/Stones/Pebble213": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1172
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble214": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1148
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble215": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1313
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble216": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0825
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble217": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1464
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble218": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0868
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble219": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1672
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble220": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1422
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble221": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1903
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble222": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1053
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble223": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1697
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Pebble224": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1025
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble225": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0783
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble226": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0729
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble227": {
+"rect": [
+245,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1894
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_10@h"
+},
+"Props/Stones/Pebble228": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0698
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble229": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1733
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Pebble230": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1169
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble231": {
+"rect": [
+393,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1359
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_6@h"
+},
+"Props/Stones/Pebble232": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1035
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble233": {
+"rect": [
+275,
+199,
+14,
+12
+],
+"ground": 10.5,
+"off": [
+0.0,
+0.1404
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_9"
+},
+"Props/Stones/Pebble234": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.16
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble235": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1418
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble236": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0878
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble237": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1437
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble238": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1307
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble239": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1107
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble240": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0968
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble241": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0888
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble242": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1492
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble243": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0911
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble244": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.079
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble245": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1833
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Pebble246": {
+"rect": [
+157,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2083
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_6"
+},
+"Props/Stones/Pebble247": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0117,
+0.2152
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble248": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0942
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble249": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1372
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble250": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1614
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Pebble251": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1952
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble252": {
+"rect": [
+260,
+199,
+14,
+12
+],
+"ground": 10.5,
+"off": [
+0.0,
+0.2165
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_7"
+},
+"Props/Stones/Pebble253": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1052
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble254": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1639
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble255": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1107
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble256": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1372
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble257": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1629
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble258": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1537
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble259": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1608
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Pebble260": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0747
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble261": {
+"rect": [
+200,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.214
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_2"
+},
+"Props/Stones/Pebble262": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.112
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble263": {
+"rect": [
+157,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1953
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_6"
+},
+"Props/Stones/Pebble264": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0951
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble265": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.156
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Pebble266": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1236
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble267": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1276
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble268": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1077
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble269": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1928
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble270": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.112
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble271": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1275
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble272": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1437
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble273": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1462
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble274": {
+"rect": [
+275,
+199,
+14,
+12
+],
+"ground": 10.5,
+"off": [
+0.0,
+0.2353
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_9"
+},
+"Props/Stones/Pebble275": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0806
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble276": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1626
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble277": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0948
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble278": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1897
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble279": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1621
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble280": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0824
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble281": {
+"rect": [
+245,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1843
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_10@h"
+},
+"Props/Stones/Pebble282": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1329
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Pebble283": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0929
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble284": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.122
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble285": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0987
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble286": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1587
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble287": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1289
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble288": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1463
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble289": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0974
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble290": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0909
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble291": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1322
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Pebble292": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0985
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble293": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1732
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble294": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1206
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble295": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1295
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble296": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0969
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble297": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1611
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble298": {
+"rect": [
+245,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2277
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_10@h"
+},
+"Props/Stones/Pebble299": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1453
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble300": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0779
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble301": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0963
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble302": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1513
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble303": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1718
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble304": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1019
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble305": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0845
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble306": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0627
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble307": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1235
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Pebble308": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1252
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble309": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1648
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Pebble310": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1032
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble311": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0963
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble312": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1433
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble313": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.219
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble314": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.211
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble315": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1931
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble316": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0845
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble317": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1573
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Pebble318": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1354
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble319": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1258
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble320": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2008
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble321": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1675
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble322": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.126
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble323": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.107
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble324": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1094
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble325": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1283
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble326": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0684
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble327": {
+"rect": [
+215,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1678
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_0"
+},
+"Props/Stones/Pebble328": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0853
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble329": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1453
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble330": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.153
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble331": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1561
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble332": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1881
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble333": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.127
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble334": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0825
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble335": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1575
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble336": {
+"rect": [
+393,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1224
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_6@h"
+},
+"Props/Stones/Pebble337": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1053
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble338": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0891
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble339": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1103
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble340": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1546
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble341": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1674
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble342": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1814
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble343": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1711
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble344": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.13
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble345": {
+"rect": [
+127,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.24
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_1"
+},
+"Props/Stones/Pebble346": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0781
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble347": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1428
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Pebble348": {
+"rect": [
+230,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1445
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_8"
+},
+"Props/Stones/Pebble349": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.128
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble350": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1843
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble351": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1091
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble352": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1758
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble353": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1042
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble354": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0944
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble355": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1397
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble356": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.128
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble357": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1149
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble358": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0895
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble359": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1121
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble360": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2055
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble361": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1245
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble362": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2045
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble363": {
+"rect": [
+230,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1802
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_8"
+},
+"Props/Stones/Pebble364": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0661
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble365": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1138
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble366": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1484
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble367": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1369
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble368": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1338
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble369": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0994
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble370": {
+"rect": [
+275,
+199,
+14,
+12
+],
+"ground": 10.5,
+"off": [
+0.0,
+0.1622
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_9"
+},
+"Props/Stones/Pebble371": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1486
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble372": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0801
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble373": {
+"rect": [
+501,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1044
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_6@h"
+},
+"Props/Stones/Pebble374": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0816
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Pebble375": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1497
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Pebble376": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.17
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble377": {
+"rect": [
+485,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0889
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_9@h"
+},
+"Props/Stones/Pebble378": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0807
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble379": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1305
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble380": {
+"rect": [
+393,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1757
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_6@h"
+},
+"Props/Stones/Pebble381": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1689
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble382": {
+"rect": [
+393,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1402
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_6@h"
+},
+"Props/Stones/Pebble383": {
+"rect": [
+477,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1045
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_7@h"
+},
+"Props/Stones/Pebble384": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1706
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Pebble385": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.0936
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble386": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.185
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble387": {
+"rect": [
+423,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1372
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_9@h"
+},
+"Props/Stones/Pebble388": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1753
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Pebble389": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1422
+],
+"flip": 1,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble390": {
+"rect": [
+461,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.079
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_0@h"
+},
+"Props/Stones/Pebble391": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0877
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble392": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1638
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble393": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2086
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_3@h"
+},
+"Props/Stones/Pebble394": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1673
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble395": {
+"rect": [
+157,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2187
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_6"
+},
+"Props/Stones/Pebble396": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.0787
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble397": {
+"rect": [
+8,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1517
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_3@h"
+},
+"Props/Stones/Pebble398": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1693
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Pebble399": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0768
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble400": {
+"rect": [
+454,
+199,
+6,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1053
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_4@h"
+},
+"Props/Stones/Pebble401": {
+"rect": [
+16,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1253
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_11@h"
+},
+"Props/Stones/Pebble402": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1359
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble403": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1505
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble404": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0119,
+0.2195
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble405": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1973
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Pebble406": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1321
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble407": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2015
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Pebble408": {
+"rect": [
+230,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1805
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.31
+],
+"kind": "pebble",
+"art": "pebble_8"
+},
+"Props/Stones/Pebble409": {
+"rect": [
+438,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.1218
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_1@h"
+},
+"Props/Stones/Pebble410": {
+"rect": [
+0,
+221,
+7,
+5
+],
+"ground": 3.5,
+"off": [
+0.0,
+0.1228
+],
+"flip": 0,
+"tint": [
+1.029,
+1.177,
+1.243
+],
+"kind": "pebble",
+"art": "pebble_10@h"
+},
+"Props/Stones/Pebble411": {
+"rect": [
+142,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1797
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_5"
+},
+"Props/Stones/Pebble412": {
+"rect": [
+469,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.0873
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_2@h"
+},
+"Props/Stones/Pebble413": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1489
+],
+"flip": 1,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Pebble414": {
+"rect": [
+378,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.1454
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_0@h"
+},
+"Props/Stones/Pebble415": {
+"rect": [
+493,
+199,
+7,
+6
+],
+"ground": 4.5,
+"off": [
+0.0,
+0.1125
+],
+"flip": 0,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "pebble_8@h"
+},
+"Props/Stones/Pebble416": {
+"rect": [
+245,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2121
+],
+"flip": 1,
+"tint": [
+0.798,
+0.904,
+1.043
+],
+"kind": "pebble",
+"art": "stone_10@h"
+},
+"Props/Stones/Pebble417": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0,
+0.2196
+],
+"flip": 1,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Pebble418": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1711
+],
+"flip": 0,
+"tint": [
+0.961,
+1.053,
+1.114
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Pebble419": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1444
+],
+"flip": 0,
+"tint": [
+0.864,
+1.003,
+1.179
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Rock0": {
+"rect": [
+95,
+168,
+26,
+28
+],
+"ground": 26.5,
+"off": [
+0.0103,
+0.3762
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_11"
+},
+"Props/Stones/RockB0": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.164
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Rock1": {
+"rect": [
+240,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+0.0099,
+0.3766
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_1"
+},
+"Props/Stones/RockB1": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.139
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Rock2": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+0.007,
+0.3105
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Stones/RockB2": {
+"rect": [
+303,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1308
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "stone_4@h"
+},
+"Props/Stones/Rock3": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+0.0764,
+0.5499
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/Rock4": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0186,
+0.551
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock5": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+0.0094,
+0.5375
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/Rock6": {
+"rect": [
+147,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.0135,
+0.5205
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_1@h"
+},
+"Props/Stones/RockB6": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1936
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Rock7": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0379,
+0.5068
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Stones/Rock8": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0218,
+0.721
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB8": {
+"rect": [
+267,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+0.0005,
+0.3298
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_8"
+},
+"Props/Stones/Rock9": {
+"rect": [
+63,
+168,
+31,
+29
+],
+"ground": 27.5,
+"off": [
+-0.0269,
+0.4878
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_4@h"
+},
+"Props/Stones/Rock10": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0097,
+0.4298
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock11": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+0.0625,
+0.8166
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_5"
+},
+"Props/Stones/RockB11": {
+"rect": [
+267,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+0.007,
+0.3714
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_8"
+},
+"Props/Stones/Rock12": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+0.0694,
+0.4958
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Stones/RockB12": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1928
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Rock13": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+-0.0179,
+0.4851
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/Rock14": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+-0.0365,
+0.4779
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Stones/Rock15": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+0.0824,
+0.5649
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/RockB15": {
+"rect": [
+0,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0261,
+0.2724
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_9"
+},
+"Props/Stones/Rock16": {
+"rect": [
+358,
+168,
+26,
+23
+],
+"ground": 21.5,
+"off": [
+0.0093,
+0.2545
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_8@h"
+},
+"Props/Stones/Rock17": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+0.0817,
+0.4966
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_6"
+},
+"Props/Stones/RockB17": {
+"rect": [
+408,
+199,
+14,
+10
+],
+"ground": 8.5,
+"off": [
+0.0051,
+0.2436
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "pebble_10"
+},
+"Props/Stones/Rock18": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+-0.0105,
+0.3361
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/RockB18": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1507
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Rock19": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0112,
+0.4777
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/Rock20": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+0.0111,
+0.4029
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Stones/RockB20": {
+"rect": [
+142,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1641
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "pebble_5"
+},
+"Props/Stones/Rock21": {
+"rect": [
+147,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.0079,
+0.4441
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_1@h"
+},
+"Props/Stones/RockB21": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1189
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Rock22": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0631,
+0.7371
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_3"
+},
+"Props/Stones/Rock23": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+0.0096,
+0.4208
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Stones/RockB23": {
+"rect": [
+245,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1398
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "stone_10@h"
+},
+"Props/Stones/Rock24": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0515,
+0.5792
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/RockB24": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2316
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Rock25": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+-0.0026,
+0.5028
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Stones/RockB25": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1714
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Rock26": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+0.0132,
+0.3474
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Stones/RockB26": {
+"rect": [
+230,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1931
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "pebble_8"
+},
+"Props/Stones/Rock27": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+-0.004,
+0.319
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/Rock28": {
+"rect": [
+63,
+168,
+31,
+29
+],
+"ground": 27.5,
+"off": [
+-0.0063,
+0.3377
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_4@h"
+},
+"Props/Stones/RockB28": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1635
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Rock29": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0465,
+0.5587
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock30": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0179,
+0.3299
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Stones/Rock31": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+0.0173,
+0.6079
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_6"
+},
+"Props/Stones/RockB31": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+0.0073,
+0.3066
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Stones/Rock32": {
+"rect": [
+385,
+168,
+28,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0263,
+0.3078
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_3"
+},
+"Props/Stones/RockB32": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1493
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Rock33": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0165,
+0.5779
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock34": {
+"rect": [
+0,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0426,
+0.4304
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_9"
+},
+"Props/Stones/Rock35": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+-0.034,
+0.452
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Stones/RockB35": {
+"rect": [
+157,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1989
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "pebble_6"
+},
+"Props/Stones/Rock36": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+0.0005,
+0.2863
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Stones/RockB36": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1545
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Rock37": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.026,
+0.6887
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/RockB37": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0099,
+0.3004
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Stones/Rock38": {
+"rect": [
+29,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0112,
+0.3139
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_6"
+},
+"Props/Stones/RockB38": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1201
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Rock39": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0214,
+0.6008
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB39": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+0.0002,
+0.2938
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Stones/Rock40": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+0.0084,
+0.4022
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/Rock41": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+0.006,
+0.5887
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/Rock42": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0623,
+0.6476
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock43": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+0.0069,
+0.4069
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Stones/Rock44": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+0.0745,
+0.4869
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/RockB44": {
+"rect": [
+348,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2153
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "pebble_11"
+},
+"Props/Stones/Rock45": {
+"rect": [
+240,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+-0.0196,
+0.3134
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_1"
+},
+"Props/Stones/Rock46": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0218,
+0.6132
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB46": {
+"rect": [
+275,
+199,
+14,
+12
+],
+"ground": 10.5,
+"off": [
+0.0,
+0.2098
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "pebble_9"
+},
+"Props/Stones/Rock47": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0679,
+0.6363
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB47": {
+"rect": [
+358,
+168,
+26,
+23
+],
+"ground": 21.5,
+"off": [
+0.0085,
+0.3418
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_8@h"
+},
+"Props/Stones/Rock48": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+-0.014,
+0.4351
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Stones/RockB48": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.201
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Rock49": {
+"rect": [
+95,
+168,
+26,
+28
+],
+"ground": 26.5,
+"off": [
+0.0067,
+0.3515
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_11"
+},
+"Props/Stones/Rock50": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+0.0091,
+0.5226
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/RockB50": {
+"rect": [
+290,
+199,
+12,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1589
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "stone_2@h"
+},
+"Props/Stones/Rock51": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.0105,
+0.5108
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Stones/Rock52": {
+"rect": [
+443,
+168,
+28,
+22
+],
+"ground": 20.5,
+"off": [
+-0.0273,
+0.361
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_4"
+},
+"Props/Stones/Rock53": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+-0.0389,
+0.4666
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/Rock54": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0359,
+0.4669
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Stones/RockB54": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1967
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Rock55": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+0.0079,
+0.5723
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/RockB55": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1879
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Rock56": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0212,
+0.4376
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Stones/Rock57": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+-0.0316,
+0.5435
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_6"
+},
+"Props/Stones/Rock58": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0747,
+0.7524
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB58": {
+"rect": [
+414,
+168,
+28,
+23
+],
+"ground": 21.5,
+"off": [
+0.0085,
+0.3747
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_5"
+},
+"Props/Stones/Rock59": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0802,
+0.6175
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB59": {
+"rect": [
+385,
+168,
+28,
+23
+],
+"ground": 21.5,
+"off": [
+0.004,
+0.3465
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_3"
+},
+"Props/Stones/Rock60": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+-0.023,
+0.4887
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/RockB60": {
+"rect": [
+127,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1647
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "pebble_1"
+},
+"Props/Stones/Rock61": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0226,
+0.5921
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/Rock62": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+0.0103,
+0.2945
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/Rock63": {
+"rect": [
+240,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+0.0004,
+0.3685
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_1"
+},
+"Props/Stones/RockB63": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1663
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Rock64": {
+"rect": [
+414,
+168,
+28,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0254,
+0.3445
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_5"
+},
+"Props/Stones/RockB64": {
+"rect": [
+186,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1297
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "stone_1@h"
+},
+"Props/Stones/Rock65": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+0.0115,
+0.5779
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_6"
+},
+"Props/Stones/Rock66": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+0.0174,
+0.672
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_3"
+},
+"Props/Stones/Rock67": {
+"rect": [
+240,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+-0.0318,
+0.3758
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_1"
+},
+"Props/Stones/RockB67": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1786
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Rock68": {
+"rect": [
+147,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.0095,
+0.433
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_1@h"
+},
+"Props/Stones/RockB68": {
+"rect": [
+172,
+199,
+13,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.157
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "stone_8@h"
+},
+"Props/Stones/Rock69": {
+"rect": [
+472,
+168,
+24,
+22
+],
+"ground": 20.5,
+"off": [
+0.0003,
+0.2915
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_2"
+},
+"Props/Stones/Rock70": {
+"rect": [
+240,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+-0.0014,
+0.1731
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_1"
+},
+"Props/Stones/Rock71": {
+"rect": [
+63,
+168,
+31,
+29
+],
+"ground": 27.5,
+"off": [
+0.0083,
+0.5442
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_4@h"
+},
+"Props/Stones/Rock72": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0618,
+0.7026
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock73": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0328,
+0.4084
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Stones/RockB73": {
+"rect": [
+245,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.17
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "stone_10@h"
+},
+"Props/Stones/Rock74": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0135,
+0.4102
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Stones/Rock75": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0699,
+0.6922
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_3"
+},
+"Props/Stones/RockB75": {
+"rect": [
+472,
+168,
+24,
+22
+],
+"ground": 20.5,
+"off": [
+-0.0274,
+0.2669
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_2"
+},
+"Props/Stones/Rock76": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0582,
+0.7296
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/Rock77": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0233,
+0.728
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB77": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+0.0002,
+0.3475
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/Rock78": {
+"rect": [
+95,
+168,
+26,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0083,
+0.2677
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_11"
+},
+"Props/Stones/RockB78": {
+"rect": [
+230,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.1341
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "pebble_8"
+},
+"Props/Stones/Rock79": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.0048,
+0.4789
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Stones/Rock80": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+-0.009,
+0.3985
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Stones/RockB80": {
+"rect": [
+87,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1754
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "stone_7@h"
+},
+"Props/Stones/Rock81": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0324,
+0.518
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Stones/Rock82": {
+"rect": [
+147,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0146,
+0.4475
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_1@h"
+},
+"Props/Stones/Rock83": {
+"rect": [
+358,
+168,
+26,
+23
+],
+"ground": 21.5,
+"off": [
+0.0038,
+0.355
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_8@h"
+},
+"Props/Stones/Rock84": {
+"rect": [
+29,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0215,
+0.2881
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "stone_6"
+},
+"Props/Stones/RockB84": {
+"rect": [
+446,
+199,
+7,
+7
+],
+"ground": 5.5,
+"off": [
+0.0,
+0.123
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "pebble_5@h"
+},
+"Props/Stones/Rock85": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0191,
+0.5191
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB85": {
+"rect": [
+358,
+168,
+26,
+23
+],
+"ground": 21.5,
+"off": [
+0.0058,
+0.3355
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_8@h"
+},
+"Props/Stones/Rock86": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0687,
+0.6436
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/RockB86": {
+"rect": [
+29,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+0.004,
+0.3649
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_6"
+},
+"Props/Stones/Rock87": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0274,
+0.6153
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_1"
+},
+"Props/Stones/RockB87": {
+"rect": [
+385,
+168,
+28,
+23
+],
+"ground": 21.5,
+"off": [
+0.0085,
+0.3484
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_3"
+},
+"Props/Stones/Rock88": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+-0.0284,
+0.4838
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/RockB88": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1899
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Rock89": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+0.0224,
+0.6182
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Stones/RockB89": {
+"rect": [
+127,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0139,
+0.2553
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "pebble_1"
+},
+"Props/Stones/Rock90": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0274,
+0.5688
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock91": {
+"rect": [
+0,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0438,
+0.4689
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_9"
+},
+"Props/Stones/RockB91": {
+"rect": [
+142,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1922
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "pebble_5"
+},
+"Props/Stones/Rock92": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.013,
+0.62
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/RockB92": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+0.0083,
+0.2504
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Stones/Rock93": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0825,
+0.6961
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_0"
+},
+"Props/Stones/Rock94": {
+"rect": [
+267,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+0.0019,
+0.3621
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_8"
+},
+"Props/Stones/Rock95": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+0.0105,
+0.496
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Stones/Rock96": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0804,
+0.7558
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/RockB96": {
+"rect": [
+240,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+-0.026,
+0.2975
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_1"
+},
+"Props/Stones/Rock97": {
+"rect": [
+358,
+168,
+26,
+23
+],
+"ground": 21.5,
+"off": [
+0.0002,
+0.3346
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_8@h"
+},
+"Props/Stones/RockB97": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1903
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Rock98": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.0063,
+0.6146
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Stones/RockB98": {
+"rect": [
+215,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2382
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "pebble",
+"art": "pebble_0"
+},
+"Props/Stones/Rock99": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0258,
+0.3443
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Stones/Rock100": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.008,
+0.3771
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Stones/Rock101": {
+"rect": [
+29,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0022,
+0.2625
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_6"
+},
+"Props/Stones/RockB101": {
+"rect": [
+127,
+199,
+14,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1887
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "pebble_1"
+},
+"Props/Stones/Rock102": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+0.0151,
+0.4176
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Stones/Rock103": {
+"rect": [
+443,
+168,
+28,
+22
+],
+"ground": 20.5,
+"off": [
+0.0019,
+0.3088
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_4"
+},
+"Props/Stones/Rock104": {
+"rect": [
+29,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0021,
+0.2021
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_6"
+},
+"Props/Stones/Rock105": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.058,
+0.685
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_0"
+},
+"Props/Stones/Rock106": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+-0.015,
+0.4149
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Stones/Rock107": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+-0.0148,
+0.5027
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_6"
+},
+"Props/Stones/RockB107": {
+"rect": [
+472,
+168,
+24,
+22
+],
+"ground": 20.5,
+"off": [
+-0.0178,
+0.3303
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_2"
+},
+"Props/Stones/Rock108": {
+"rect": [
+267,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+0.0091,
+0.2769
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_8"
+},
+"Props/Stones/RockB108": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1394
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Rock109": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+-0.0362,
+0.4729
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Stones/Rock110": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+0.0183,
+0.457
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Stones/Rock111": {
+"rect": [
+58,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.029,
+0.3081
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_0"
+},
+"Props/Stones/RockB111": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1364
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Rock112": {
+"rect": [
+414,
+168,
+28,
+23
+],
+"ground": 21.5,
+"off": [
+0.0121,
+0.3434
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_5"
+},
+"Props/Stones/Rock113": {
+"rect": [
+363,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+-0.0237,
+0.2925
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_3@h"
+},
+"Props/Stones/Rock114": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+0.0698,
+0.5569
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/RockB114": {
+"rect": [
+200,
+199,
+14,
+13
+],
+"ground": 11.5,
+"off": [
+0.0,
+0.2572
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "pebble",
+"art": "pebble_2"
+},
+"Props/Stones/Rock115": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+-0.0177,
+0.4152
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Stones/Rock116": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0339,
+0.7535
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock117": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0488,
+0.6871
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock118": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0177,
+0.4845
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_3"
+},
+"Props/Stones/RockB118": {
+"rect": [
+267,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+0.0067,
+0.3881
+],
+"flip": 0,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "stone_8"
+},
+"Props/Stones/Rock119": {
+"rect": [
+58,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0057,
+0.2744
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_0"
+},
+"Props/Stones/Rock120": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0352,
+0.5417
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Stones/RockB120": {
+"rect": [
+333,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.2505
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "pebble",
+"art": "pebble_3"
+},
+"Props/Stones/Rock121": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0237,
+0.5404
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock122": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0675,
+0.7353
+],
+"flip": 1,
+"tint": [
+0.862,
+1.005,
+1.183
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/Rock123": {
+"rect": [
+443,
+168,
+28,
+22
+],
+"ground": 20.5,
+"off": [
+0.0072,
+0.4104
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_4"
+},
+"Props/Stones/RockB123": {
+"rect": [
+113,
+199,
+13,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1465
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "stone_11@h"
+},
+"Props/Stones/Rock124": {
+"rect": [
+385,
+168,
+28,
+23
+],
+"ground": 21.5,
+"off": [
+0.0112,
+0.4005
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "stone_3"
+},
+"Props/Stones/Rock125": {
+"rect": [
+58,
+199,
+28,
+21
+],
+"ground": 19.5,
+"off": [
+-0.0136,
+0.3219
+],
+"flip": 0,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "stone",
+"art": "stone_0"
+},
+"Props/Stones/RockB125": {
+"rect": [
+100,
+199,
+12,
+14
+],
+"ground": 12.5,
+"off": [
+0.0,
+0.1215
+],
+"flip": 1,
+"tint": [
+1.025,
+1.177,
+1.248
+],
+"kind": "pebble",
+"art": "pebble_4"
+},
+"Props/Stones/Rock126": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+0.0261,
+0.6041
+],
+"flip": 1,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Stones/RockB126": {
+"rect": [
+318,
+199,
+14,
+11
+],
+"ground": 9.5,
+"off": [
+0.0,
+0.1786
+],
+"flip": 0,
+"tint": [
+0.9,
+1.239,
+1.312
+],
+"kind": "pebble",
+"art": "stone_5@h"
+},
+"Props/Stones/Rock127": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+-0.0293,
+0.4513
+],
+"flip": 1,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Stones/Rock128": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0571,
+0.6765
+],
+"flip": 0,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/RockB128": {
+"rect": [
+358,
+168,
+26,
+23
+],
+"ground": 21.5,
+"off": [
+0.0074,
+0.3557
+],
+"flip": 1,
+"tint": [
+0.958,
+1.054,
+1.121
+],
+"kind": "stone",
+"art": "boulder_8@h"
+},
+"Props/Stones/Rock129": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.057,
+0.7126
+],
+"flip": 0,
+"tint": [
+0.797,
+0.907,
+1.048
+],
+"kind": "stone",
+"art": "boulder_3"
+},
+"Props/Stones/MesaRock0_0": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.037,
+0.8915
+],
+"flip": 0,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "boulder",
+"art": "boulder_1"
+},
+"Props/Stones/MesaRock0_1": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+0.0788,
+0.6459
+],
+"flip": 0,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "stone",
+"art": "boulder_6"
+},
+"Props/Stones/MesaRock0_2": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+0.0244,
+0.6668
+],
+"flip": 1,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "stone",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock0_3": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0414,
+0.8439
+],
+"flip": 1,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Stones/MesaRock1_0": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0119,
+0.7699
+],
+"flip": 0,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "boulder",
+"art": "boulder_1"
+},
+"Props/Stones/MesaRock1_1": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+-0.0824,
+0.6277
+],
+"flip": 0,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "stone",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock1_2": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+0.017,
+0.4034
+],
+"flip": 1,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Stones/MesaRock1_3": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0218,
+0.7592
+],
+"flip": 1,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "boulder",
+"art": "boulder_2"
+},
+"Props/Stones/MesaRock2_0": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0515,
+0.6533
+],
+"flip": 0,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "stone",
+"art": "boulder_1"
+},
+"Props/Stones/MesaRock2_1": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+0.0254,
+0.7161
+],
+"flip": 0,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "stone",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock2_2": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+0.0266,
+1.0048
+],
+"flip": 1,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "boulder",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock2_3": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+-0.0296,
+0.6218
+],
+"flip": 1,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "stone",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock3_0": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+-0.0132,
+0.912
+],
+"flip": 0,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "boulder",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock3_1": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0067,
+1.0621
+],
+"flip": 0,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Stones/MesaRock3_2": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0222,
+0.673
+],
+"flip": 1,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Stones/MesaRock3_3": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+-0.0084,
+0.958
+],
+"flip": 1,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "boulder",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock4_0": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+0.0049,
+0.7152
+],
+"flip": 0,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "boulder",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock4_1": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0529,
+0.6739
+],
+"flip": 0,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "stone",
+"art": "boulder_0"
+},
+"Props/Stones/MesaRock4_2": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+0.0238,
+0.7176
+],
+"flip": 1,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "stone",
+"art": "boulder_3"
+},
+"Props/Stones/MesaRock4_3": {
+"rect": [
+0,
+109,
+62,
+58
+],
+"ground": 56.5,
+"off": [
+0.0151,
+1.0368
+],
+"flip": 1,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "boulder",
+"art": "boulder_4"
+},
+"Props/Stones/MesaRock5_0": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+-0.0973,
+0.5385
+],
+"flip": 0,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "stone",
+"art": "boulder_5"
+},
+"Props/Stones/MesaRock5_1": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0015,
+0.9988
+],
+"flip": 0,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Stones/MesaRock5_2": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0045,
+0.7715
+],
+"flip": 1,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Stones/MesaRock5_3": {
+"rect": [
+189,
+109,
+55,
+54
+],
+"ground": 52.5,
+"off": [
+-0.067,
+0.7073
+],
+"flip": 1,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "stone",
+"art": "crag_1@h"
+},
+"Props/Stones/MesaRock6_0": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0837,
+1.1218
+],
+"flip": 0,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Stones/MesaRock6_1": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0617,
+0.9512
+],
+"flip": 0,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "boulder",
+"art": "boulder_1"
+},
+"Props/Stones/MesaRock6_2": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.024,
+0.6846
+],
+"flip": 1,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/MesaRock6_3": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0646,
+0.6301
+],
+"flip": 1,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "stone",
+"art": "boulder_3"
+},
+"Props/Stones/MesaRock7_0": {
+"rect": [
+0,
+109,
+62,
+58
+],
+"ground": 56.5,
+"off": [
+0.0053,
+1.098
+],
+"flip": 0,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "boulder",
+"art": "boulder_4"
+},
+"Props/Stones/MesaRock7_1": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0919,
+0.5037
+],
+"flip": 0,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "stone",
+"art": "boulder_1"
+},
+"Props/Stones/MesaRock7_2": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0161,
+0.6491
+],
+"flip": 1,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "boulder",
+"art": "boulder_2"
+},
+"Props/Stones/MesaRock7_3": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0898,
+0.6321
+],
+"flip": 1,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/MesaRock8_0": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+0.0185,
+0.6114
+],
+"flip": 1,
+"tint": [
+1.08,
+1.009,
+0.965
+],
+"kind": "stone",
+"art": "boulder_3"
+},
+"Props/Stones/MesaRock8_1": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0138,
+0.5285
+],
+"flip": 1,
+"tint": [
+1.176,
+1.17,
+1.105
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Stones/MesaRock8_2": {
+"rect": [
+0,
+109,
+62,
+58
+],
+"ground": 56.5,
+"off": [
+0.0715,
+0.9828
+],
+"flip": 0,
+"tint": [
+0.952,
+0.863,
+0.861
+],
+"kind": "boulder",
+"art": "boulder_4"
+},
+"Props/Stones/MesaRock8_3": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+-0.0304,
+0.4889
+],
+"flip": 0,
+"tint": [
+1.145,
+1.13,
+1.068
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Canyon/Boulder0": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0,
+0.6788
+],
+"flip": 0,
+"tint": [
+0.928,
+0.994,
+1.047
+],
+"kind": "boulder",
+"art": "boulder_1"
+},
+"Props/Canyon/Boulder1": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0,
+0.8146
+],
+"flip": 0,
+"tint": [
+0.921,
+0.998,
+1.061
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Canyon/Boulder2": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+0.0,
+0.3689
+],
+"flip": 1,
+"tint": [
+0.911,
+1.004,
+1.08
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Canyon/Boulder3": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0131,
+0.9518
+],
+"flip": 1,
+"tint": [
+0.909,
+1.004,
+1.083
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Chasm/RimW0": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0075,
+1.0896
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Chasm/RimE0": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+0.0296,
+0.9444
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_6"
+},
+"Props/Chasm/RimW1": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+0.0192,
+0.4168
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Chasm/RimE1": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0116,
+0.8894
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_8"
+},
+"Props/Chasm/RimW2": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+-0.0237,
+0.7208
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_6"
+},
+"Props/Chasm/RimE2": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0058,
+0.536
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/RimW3": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0414,
+0.8676
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_2@h"
+},
+"Props/Chasm/RimE3": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0293,
+0.9511
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Chasm/RimW4": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+0.0457,
+1.1075
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_5"
+},
+"Props/Chasm/RimE4": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+-0.0181,
+0.5687
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_6"
+},
+"Props/Chasm/RimW5": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+0.0364,
+1.0165
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/RimE5": {
+"rect": [
+0,
+109,
+62,
+58
+],
+"ground": 56.5,
+"off": [
+-0.0096,
+1.0951
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_4"
+},
+"Props/Chasm/RimW7": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.01,
+0.6971
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_2"
+},
+"Props/Chasm/RimE7": {
+"rect": [
+240,
+168,
+26,
+26
+],
+"ground": 24.5,
+"off": [
+-0.0108,
+0.6243
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "stone_1"
+},
+"Props/Chasm/RimW9": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0206,
+0.8482
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_2"
+},
+"Props/Chasm/RimE9": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+-0.0202,
+0.5093
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Chasm/RimW10": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.002,
+0.7333
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Chasm/RimE10": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0439,
+1.1694
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Chasm/RimW11": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0019,
+0.5585
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Chasm/RimE11": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+-0.0061,
+0.6759
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Chasm/RimW12": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.032,
+0.9375
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/RimE12": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+-0.0104,
+0.927
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_6"
+},
+"Props/Chasm/RimW14": {
+"rect": [
+326,
+168,
+31,
+23
+],
+"ground": 21.5,
+"off": [
+-0.0127,
+0.9141
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_2@h"
+},
+"Props/Chasm/RimE14": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0268,
+1.0996
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/RimW15": {
+"rect": [
+294,
+168,
+31,
+25
+],
+"ground": 23.5,
+"off": [
+-0.0134,
+0.4341
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_3@h"
+},
+"Props/Chasm/RimE15": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0171,
+0.7473
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/RimW16": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+-0.0321,
+0.5302
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Chasm/RimE16": {
+"rect": [
+147,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0133,
+0.9765
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_1@h"
+},
+"Props/Chasm/RimW17": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+-0.0478,
+0.6721
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Chasm/RimE17": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0129,
+0.7662
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Chasm/RimW18": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0482,
+0.9542
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_8"
+},
+"Props/Chasm/RimE18": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+-0.0263,
+0.5566
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_6"
+},
+"Props/Chasm/RimW19": {
+"rect": [
+414,
+0,
+60,
+60
+],
+"ground": 58.5,
+"off": [
+-0.0476,
+1.0431
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_7"
+},
+"Props/Chasm/RimE19": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+-0.0348,
+1.0695
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_5"
+},
+"Props/Chasm/RimW21": {
+"rect": [
+0,
+168,
+30,
+30
+],
+"ground": 28.5,
+"off": [
+0.005,
+0.5193
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_7@h"
+},
+"Props/Chasm/RimE21": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.013,
+0.6591
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Chasm/RimW22": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+-0.027,
+0.7874
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_6"
+},
+"Props/Chasm/RimE22": {
+"rect": [
+147,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0069,
+0.9266
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_1@h"
+},
+"Props/Chasm/RimW23": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0212,
+0.8324
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_2"
+},
+"Props/Chasm/RimE23": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+-0.0157,
+0.9088
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_6"
+},
+"Props/Chasm/RimW25": {
+"rect": [
+147,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+0.0045,
+0.5776
+],
+"flip": 0,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "stone",
+"art": "boulder_1@h"
+},
+"Props/Chasm/RimE25": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0084,
+0.5478
+],
+"flip": 1,
+"tint": [
+1.025,
+1.065,
+1.102
+],
+"kind": "boulder",
+"art": "boulder_8"
+},
+"Props/Chasm/Talus0": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+0.0,
+0.9899
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "stone_10"
+},
+"Props/Chasm/Talus1": {
+"rect": [
+31,
+168,
+31,
+30
+],
+"ground": 28.5,
+"off": [
+-0.0167,
+0.5856
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "stone",
+"art": "boulder_5@h"
+},
+"Props/Chasm/Talus2": {
+"rect": [
+0,
+109,
+62,
+58
+],
+"ground": 56.5,
+"off": [
+-0.026,
+0.6491
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_4"
+},
+"Props/Chasm/Talus3": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+0.0,
+0.5735
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_2"
+},
+"Props/Chasm/Talus4": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0234,
+0.8886
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_8"
+},
+"Props/Chasm/Talus5": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0308,
+0.3948
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/Talus6": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0,
+0.5065
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_1"
+},
+"Props/Chasm/Talus7": {
+"rect": [
+147,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0148,
+0.4212
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "stone",
+"art": "boulder_1@h"
+},
+"Props/Chasm/Talus8": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0296,
+0.633
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_1"
+},
+"Props/Chasm/Talus9": {
+"rect": [
+351,
+0,
+62,
+60
+],
+"ground": 58.5,
+"off": [
+-0.0168,
+0.57
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "stone",
+"art": "boulder_5"
+},
+"Props/Chasm/Talus10": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0,
+0.4148
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_8"
+},
+"Props/Chasm/Talus11": {
+"rect": [
+179,
+168,
+31,
+28
+],
+"ground": 26.5,
+"off": [
+-0.0143,
+0.6441
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "stone",
+"art": "boulder_0@h"
+},
+"Props/Chasm/Talus12": {
+"rect": [
+371,
+109,
+52,
+46
+],
+"ground": 44.5,
+"off": [
+0.0,
+0.8347
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_8"
+},
+"Props/Chasm/Talus13": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0,
+0.973
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Chasm/Talus14": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0195,
+0.6148
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "stone",
+"art": "boulder_2"
+},
+"Props/Chasm/Talus15": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+0.0,
+0.4275
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/Talus16": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0169,
+0.915
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_1"
+},
+"Props/Chasm/Talus17": {
+"rect": [
+122,
+168,
+24,
+28
+],
+"ground": 26.5,
+"off": [
+0.0105,
+0.3976
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "stone",
+"art": "stone_7"
+},
+"Props/Chasm/Talus18": {
+"rect": [
+424,
+109,
+62,
+38
+],
+"ground": 36.5,
+"off": [
+0.0,
+0.5832
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_6"
+},
+"Props/Chasm/Talus19": {
+"rect": [
+126,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+-0.0282,
+0.7612
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_0"
+},
+"Props/Chasm/Talus20": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0253,
+0.7166
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/Talus21": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0192,
+0.8608
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/Talus22": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0213,
+0.8865
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_2"
+},
+"Props/Chasm/Talus23": {
+"rect": [
+63,
+109,
+62,
+56
+],
+"ground": 54.5,
+"off": [
+0.0121,
+0.9626
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_1"
+},
+"Props/Chasm/Talus24": {
+"rect": [
+211,
+168,
+28,
+27
+],
+"ground": 25.5,
+"off": [
+0.0125,
+0.5234
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "stone",
+"art": "stone_10"
+},
+"Props/Chasm/Talus25": {
+"rect": [
+245,
+109,
+62,
+50
+],
+"ground": 48.5,
+"off": [
+-0.0274,
+0.651
+],
+"flip": 1,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_3"
+},
+"Props/Chasm/Talus26": {
+"rect": [
+95,
+168,
+26,
+28
+],
+"ground": 26.5,
+"off": [
+0.0,
+0.3121
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "stone",
+"art": "stone_11"
+},
+"Props/Chasm/Talus27": {
+"rect": [
+308,
+109,
+62,
+46
+],
+"ground": 44.5,
+"off": [
+-0.0267,
+0.5533
+],
+"flip": 0,
+"tint": [
+0.78,
+0.793,
+0.845
+],
+"kind": "boulder",
+"art": "boulder_2"
+}
+}
+}

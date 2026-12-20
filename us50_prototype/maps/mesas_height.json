@@ -1,0 +1,56 @@
+{
+ "Props/Stones/Mesa0_0": {
+  "map": "res://maps/mesa0_height.png",
+  "x0": -110.7844,
+  "z0": -68.147,
+  "px": 0.5
+ },
+ "Props/Stones/Mesa1_0": {
+  "map": "res://maps/mesa1_height.png",
+  "x0": -104.0921,
+  "z0": 37.2548,
+  "px": 0.5
+ },
+ "Props/Stones/Mesa2_0": {
+  "map": "res://maps/mesa2_height.png",
+  "x0": 137.7934,
+  "z0": 42.1617,
+  "px": 0.5
+ },
+ "Props/Stones/Mesa3_0": {
+  "map": "res://maps/mesa3_height.png",
+  "x0": 162.2375,
+  "z0": -74.5538,
+  "px": 0.5
+ },
+ "Props/Stones/Mesa4_0": {
+  "map": "res://maps/mesa4_height.png",
+  "x0": 31.6992,
+  "z0": 52.147,
+  "px": 0.5
+ },
+ "Props/Stones/Mesa5_0": {
+  "map": "res://maps/mesa5_height.png",
+  "x0": -39.784,
+  "z0": 57.0538,
+  "px": 0.5
+ },
+ "Props/Stones/Mesa6_0": {
+  "map": "res://maps/mesa6_height.png",
+  "x0": 48.7877,
+  "z0": -85.0317,
+  "px": 0.5
+ },
+ "Props/Stones/Mesa7_0": {
+  "map": "res://maps/mesa7_height.png",
+  "x0": -127.3129,
+  "z0": -27.2206,
+  "px": 0.5
+ },
+ "Props/Stones/Mesa8_0": {
+  "map": "res://maps/mesa8_height.png",
+  "x0": 186.8281,
+  "z0": -21.5637,
+  "px": 0.5
+ }
+}
