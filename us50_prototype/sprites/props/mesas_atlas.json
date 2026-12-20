@@ -1,0 +1,126 @@
+{
+"atlas": [
+1761,
+275
+],
+"source": "Tripo mesh + Blender pixel render (tools/mesa_pixel/)",
+"sprites": {
+"Props/Stones/Mesa0_0": {
+"rect": [
+0,
+0,
+210,
+247
+],
+"ground": 240.46,
+"off": [
+0.0,
+5.5967
+]
+},
+"Props/Stones/Mesa1_0": {
+"rect": [
+211,
+0,
+188,
+185
+],
+"ground": 178.12,
+"off": [
+0.0,
+3.5106
+]
+},
+"Props/Stones/Mesa2_0": {
+"rect": [
+400,
+0,
+210,
+275
+],
+"ground": 268.46,
+"off": [
+0.0,
+5.5967
+]
+},
+"Props/Stones/Mesa3_0": {
+"rect": [
+611,
+0,
+228,
+225
+],
+"ground": 218.61,
+"off": [
+0.0,
+4.3208
+]
+},
+"Props/Stones/Mesa4_0": {
+"rect": [
+840,
+0,
+160,
+187
+],
+"ground": 180.51,
+"off": [
+0.0,
+4.1853
+]
+},
+"Props/Stones/Mesa5_0": {
+"rect": [
+1001,
+0,
+188,
+185
+],
+"ground": 178.12,
+"off": [
+0.0,
+3.5106
+]
+},
+"Props/Stones/Mesa6_0": {
+"rect": [
+1190,
+0,
+210,
+275
+],
+"ground": 268.46,
+"off": [
+0.0,
+5.5967
+]
+},
+"Props/Stones/Mesa7_0": {
+"rect": [
+1401,
+0,
+188,
+185
+],
+"ground": 178.12,
+"off": [
+0.0,
+3.5106
+]
+},
+"Props/Stones/Mesa8_0": {
+"rect": [
+1590,
+0,
+170,
+199
+],
+"ground": 192.09,
+"off": [
+0.0,
+4.4601
+]
+}
+}
+}

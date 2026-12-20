@@ -1,0 +1,150 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2"]
+[ext_resource type="Shader" path="res://shaders/sandstorm.gdshader" id="3"]
+[ext_resource type="Script" path="res://scripts/hud.gd" id="4"]
+
+[sub_resource type="Environment" id="env"]
+background_mode = 1
+background_color = Color(0.05, 0.06, 0.1, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.5, 0.5, 0.5, 1)
+tonemap_mode = 3
+ssao_enabled = true
+ssao_radius = 1.5
+ssao_intensity = 1.2
+glow_enabled = true
+glow_intensity = 0.6
+glow_bloom = 0.05
+glow_hdr_threshold = 1.2
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.8, 0.62, 0.42, 1)
+fog_density = 0.3
+fog_depth_begin = 46.0
+fog_depth_end = 120.0
+
+[sub_resource type="ShaderMaterial" id="storm_mat"]
+shader = ExtResource("3")
+
+[sub_resource type="StandardMaterial3D" id="dust_mat"]
+shading_mode = 0
+albedo_color = Color(0.85, 0.68, 0.48, 1)
+
+[sub_resource type="BoxMesh" id="dust_mesh"]
+material = SubResource("dust_mat")
+size = Vector3(0.3, 0.06, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="mote_mat"]
+albedo_color = Color(1, 0.95, 0.85, 1)
+emission_enabled = true
+emission = Color(1, 0.9, 0.7, 1)
+emission_energy_multiplier = 0.4
+
+[sub_resource type="BoxMesh" id="mote_mesh"]
+material = SubResource("mote_mat")
+size = Vector3(0.05, 0.05, 0.05)
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="ViewClip" type="Control" parent="."]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+mouse_filter = 2
+
+[node name="View" type="TextureRect" parent="ViewClip"]
+texture_filter = 1
+layout_mode = 0
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Game" type="SubViewport" parent="."]
+size = Vector2i(962, 542)
+positional_shadow_atlas_size = 4096
+render_target_update_mode = 4
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Game"]
+environment = SubResource("env")
+
+[node name="Sun" type="DirectionalLight3D" parent="Game"]
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 0.8
+directional_shadow_mode = 0
+directional_shadow_max_distance = 80.0
+
+[node name="Moon" type="DirectionalLight3D" parent="Game"]
+light_color = Color(0.55, 0.65, 1, 1)
+light_energy = 0.2
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 0.8
+directional_shadow_mode = 0
+directional_shadow_max_distance = 80.0
+
+[node name="Camera" type="Camera3D" parent="Game"]
+projection = 1
+size = 15.0
+near = 1.0
+far = 120.0
+
+[node name="Level" type="Node3D" parent="Game"]
+
+[node name="Player" parent="Game" instance=ExtResource("2")]
+
+[node name="Dust" type="CPUParticles3D" parent="Game"]
+emitting = false
+amount = 160
+lifetime = 1.6
+local_coords = false
+mesh = SubResource("dust_mesh")
+emission_shape = 3
+emission_box_extents = Vector3(18, 3, 16)
+direction = Vector3(1, 0, 0.12)
+spread = 8.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 12.0
+initial_velocity_max = 20.0
+
+[node name="StormLayer" type="CanvasLayer" parent="Game"]
+
+[node name="StormOverlay" type="ColorRect" parent="Game/StormLayer"]
+material = SubResource("storm_mat")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="UI" type="CanvasLayer" parent="."]
+script = ExtResource("4")
+
+[node name="Motes" type="CPUParticles3D" parent="Game"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+emitting = false
+amount = 90
+lifetime = 8.0
+preprocess = 8.0
+mesh = SubResource("mote_mesh")
+emission_shape = 3
+emission_box_extents = Vector3(4.8, 2, 3.8)
+direction = Vector3(1, 0.2, 0)
+spread = 180.0
+gravity = Vector3(0, -0.02, 0)
+initial_velocity_min = 0.05
+initial_velocity_max = 0.2
